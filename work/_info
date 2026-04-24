@@ -1,0 +1,169 @@
+m255
+K4
+z2
+!s12c _opt1
+Z0 !s99 nomlopt
+!s12c _opt
+R0
+!s11f vlog 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/Gorkem/AppData/Local/quartus
+T_opt
+!s110 1777045097
+V[BL>I9]:lnW88hLgVOFZ<2
+04 9 4 work testbench fast 0
+=1-4c1d967fef04-69eb8e68-1ea-5130
+R0
+Z2 !s12f OEM100
+Z3 !s12b OEM100
+!s124 OEM10U5 
+Z4 !s135 nogc
+Z5 o-quiet -auto_acc_if_foreign -work work
+Z6 tCvgOpt 0
+n@_opt
+Z7 OL;O;2024.3;79
+R1
+T_opt1
+!s110 1777045230
+V2[EVQRYoAlFIe_>acGkS10
+04 10 4 work controller fast 0
+=1-4c1d967fef04-69eb8eed-38c-234
+R0
+R2
+R3
+!s124 OEM10U4 
+R4
+R5
+R6
+n@_opt1
+R7
+valudec
+Z8 2controller.sv|controller_testbench.sv
+Z9 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z10 !s110 1777045088
+!i10b 1
+!s100 OJZOW6l45mU<lcR[kS_mN3
+IIlFYBRgA_j4TT6oc6TiI10
+S1
+Z11 dC:/Users/Gorkem/Desktop/HW2
+Z12 w1777045036
+Z13 8controller.sv
+Z14 Fcontroller.sv
+!i122 0
+L0 202 29
+Z15 VDg1SIo80bB@j0V0VzS_@n1
+Z16 OL;L;2024.3;79
+r1
+!s85 0
+31
+Z17 !s108 1777045088.000000
+Z18 !s107 controller_testbench.sv|controller.sv|
+Z19 !s90 -reportprogress|300|-sv|controller.sv|controller_testbench.sv|
+!i113 0
+Z20 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R6
+vcontroller
+R8
+R9
+R10
+!i10b 1
+!s100 Deg0Y84aj:4z@8n=T1=710
+IJPEKB:LWh9VbleEjZGm_`2
+S1
+R11
+R12
+R13
+R14
+!i122 0
+L0 1 51
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R6
+vinstrdec
+R8
+R9
+R10
+!i10b 1
+!s100 [CI>`d2LMWZ]=QNM=b`hB0
+I:<LllE9hX@X:ENSTLJV8?0
+S1
+R11
+R12
+R13
+R14
+!i122 0
+L0 232 17
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R6
+vmaindec
+R8
+R9
+R10
+!i10b 1
+!s100 9>7M_kB?j`Z^zQSiV>Hf:2
+IH=o_TDSjj6f5B^O<RVgg53
+S1
+R11
+R12
+R13
+R14
+!i122 0
+L0 53 148
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R6
+vtestbench
+R8
+R9
+R10
+!i10b 1
+!s100 8<V;FofKTfbVa_KFoU?fP3
+IE4i0OZfN6=ekNLJQUMAIH1
+S1
+R11
+w1777043303
+8controller_testbench.sv
+Fcontroller_testbench.sv
+!i122 0
+L0 6 80
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R6
